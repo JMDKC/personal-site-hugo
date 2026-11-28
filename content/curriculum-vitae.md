@@ -39,7 +39,7 @@ Which? is the UK's consumer champion. I work in their product data & tech divisi
 Ascential is a FTSE 250-listed media company. I worked with the advertising unit, building and shipping digital tools with two Scrum teams:
 
 - Working in Scrum teams, supported the development team's delivery and the Product Owner's prioritisation, translating business requirements into shippable solutions.
-- Delivered Lions Live, a full online conversion of the Cannes Lions ('Oscars of Advertising') awards, covering 45,000 entries and a 500% uplift in users — a rebuild of format and delivery model under a fixed external deadline.
+- Delivered Lions Live, a full online conversion of the Cannes Lions event (aka, the 'Oscars of Advertising') when COVID struck, leading to a 500% uplift in users and a longer-term maintaining of awards entries.
 
 #### WARC, London — Product Manager
 
